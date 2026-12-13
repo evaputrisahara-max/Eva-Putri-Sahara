@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix INVENTARISKU – Sistem Pengelolaan Data Inventaris Barang Sekolah",
+  "description": "Aplikasi pengelolaan, pemantauan, dan pelaporan data inventaris sarana dan prasarana sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
